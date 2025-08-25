@@ -1,0 +1,140 @@
+/* Variables de color de Twitter */
+:root {
+  --twitter-blue: #1da1f2;
+  --background-dark: #15202b;
+  --card-dark: #192734;
+  --text-primary: #fff;
+  --text-secondary: #8899a6;
+  --border-color: #38444d;
+}
+
+/* Estilos generales para el cuerpo de la página */
+body {
+  background-color: var(--background-dark);
+  color: var(--text-primary);
+  font-family: 'Segoe UI', Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+}
+
+/* Contenedor principal para centrar el contenido */
+#root {
+  width: 100%;
+  max-width: 600px;
+  min-height: 100vh;
+  border-left: 1px solid var(--border-color);
+  border-right: 1px solid var(--border-color);
+}
+
+/* Estilos para el encabezado de navegación */
+.header {
+  background-color: var(--background-dark);
+  padding: 10px;
+  border-bottom: 1px solid var(--border-color);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header nav a {
+  color: var(--text-primary);
+  text-decoration: none;
+  margin-right: 20px;
+  font-weight: bold;
+}
+
+.header button {
+  background-color: transparent;
+  color: var(--twitter-blue);
+  border: none;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-left: 20px;
+}
+
+/* Estilos del formulario de tweets */
+form {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+form input[type="text"] {
+  background-color: var(--background-dark);
+  border: 1px solid var(--border-color);
+  color: var(--text-primary);
+  padding: 15px;
+  border-radius: 20px;
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+form button[type="submit"] {
+  background-color: var(--twitter-blue);
+  color: #fff;
+  border: none;
+  padding: 15px;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s ease-in-out;
+}
+
+form button[type="submit"]:hover {
+  background-color: #0c85d0;
+}
+
+/* Estilos para los tweets individuales */
+.tweet {
+  background-color: var(--card-dark);
+  border-bottom: 1px solid var(--border-color);
+  padding: 20px;
+  margin-bottom: 0;
+}
+
+.tweet p {
+  color: var(--text-primary);
+  margin: 0 0 10px 0;
+}
+
+.tweet button {
+  background-color: transparent;
+  color: var(--text-secondary);
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.tweet button:hover {
+  color: red;
+}
+
+/* Estilos de los formularios de login y registro */
+.login-form, .register-form {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+h2 {
+  color: var(--text-primary);
+  text-align: center;
+  font-size: 24px;
+}
+
+/* Estilos para la página de perfil */
+.profile-page h2 {
+  padding: 20px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.profile-page p {
+  padding: 20px;
+}
